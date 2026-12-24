@@ -30,21 +30,27 @@ const Navbar = ({ menus }: { menus: menuItem[] }) => {
   }, []);
 
   return (
-    <div
+    <header
       className={cn(
         "py-5 px-4 border-b-2 transition-all duration-300 sticky top-0 z-50 bg-background/30 backdrop-blur-md",
         hasScrolled ? "border-b-primary/10 shadow-md" : "border-b-background"
       )}
     >
-      <div
+      <nav
+        aria-label="Main"
         className={cn(
           "max-w-gutter mx-auto flex items-center justify-between transition-all duration-300"
         )}
       >
-        <div className="flex items-center gap-1.5">
+        <a
+          href="/"
+          className="flex items-center gap-1.5"
+          aria-label="AiMate Fitness — home"
+        >
           <Logo />
           <LogoText />
-        </div>
+          <span className="sr-only">AiMate Fitness</span>
+        </a>
         <div className="flex gap-9 items-center max-md:hidden">
           {menus?.map((menu) => (
             <a
@@ -65,7 +71,7 @@ const Navbar = ({ menus }: { menus: menuItem[] }) => {
             {menuOpen ? <X /> : <Menu />}
           </div>
         </div>
-      </div>
+      </nav>
       <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
         <SheetContent>
           <SheetHeader>
@@ -90,7 +96,7 @@ const Navbar = ({ menus }: { menus: menuItem[] }) => {
           </SheetHeader>
         </SheetContent>
       </Sheet>
-    </div>
+    </header>
   );
 };
 

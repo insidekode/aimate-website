@@ -50,7 +50,7 @@ const DownloadSection = ({ homeData }: { homeData: homeType }) => {
             >
               <Image
                 src={urlFor(homeData.downloaFeatureImage).url()}
-                alt="Download Feature"
+                alt="AiMate Fitness app preview — download the free AI fitness app AiMate Fitness"
                 width={800}
                 height={600}
                 className="w-full h-auto relative z-10"
@@ -149,7 +149,7 @@ const DownloadSection = ({ homeData }: { homeData: homeType }) => {
                 >
                   <Image
                     src={urlFor(homeData.downloaQr).url()}
-                    alt="QR Code"
+                    alt="Scan this QR code to download AiMate Fitness — free AI fitness app"
                     width={120}
                     height={120}
                     className="size-32"
@@ -192,7 +192,7 @@ const DownloadSection = ({ homeData }: { homeData: homeType }) => {
               >
                 <Image
                   src="/assets/play-store.png"
-                  alt="Coming Soon - Google Play"
+                  alt="AiMate Fitness on Google Play — free AI fitness app"
                   width={150}
                   height={50}
                 />

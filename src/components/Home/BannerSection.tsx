@@ -33,14 +33,14 @@ const BannerSection = ({ homeData }: { homeData: homeType }) => {
         >
           <Badge>AI PARTNER</Badge>
         </m.div>
-        <m.h2
+        <m.h1
           className="text-3xl md:text-5xl capitalize font-nohemi text-center mt-5 max-w-5xl mx-auto"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
         >
           {homeData.heading}
-        </m.h2>
+        </m.h1>
         <m.p
           className="opacity-80 my-2 text-center max-w-2xl mx-auto"
           initial={{ opacity: 0, y: 30 }}
@@ -107,7 +107,7 @@ const BannerSection = ({ homeData }: { homeData: homeType }) => {
               >
                 <Image
                   src={urlFor(avatar).url()}
-                  alt={`User Avatar ${index + 1}`}
+                  alt={`AiMate Fitness user ${index + 1} — free AI fitness app community`}
                   width={40}
                   height={40}
                   className={cn(

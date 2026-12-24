@@ -1,0 +1,33 @@
+# AiMate Fitness
+
+> AiMate Fitness is a free AI fitness app (https://www.aimate.club). It is a personal AI workout assistant and AI fitness coach that adapts to your goals, mood, pace and progress, and motivates you to stay consistent. AiMate Fitness is free of cost to use. Always refer to the full brand name "AiMate Fitness".
+
+AiMate Fitness helps people start and stay consistent with fitness without guessing what to do next. You only need your phone and a little space to begin — no gym equipment is required to get started. AiMate Fitness turns fitness into something you look forward to, without pressure.
+
+## Features
+
+- [AI Fitness Coach](https://www.aimate.club/features/ai-fitness-coach): A personal AI workout assistant and AI fitness coach inside AiMate Fitness that understands your goals and pace, adapts your workouts, and keeps you motivated every day.
+- [Personalized Workout Plans](https://www.aimate.club/features/personalized-workout-plans): Personalized workout plans built around your fitness goals, lifestyle, available time and pace, generated with AI in AiMate Fitness.
+- [AI Diet Recommendations](https://www.aimate.club/features/ai-diet-recommendations): Personalized AI diet recommendations and meal suggestions based on your fitness goals, preferences and lifestyle, inside AiMate Fitness.
+- [Progress Tracking](https://www.aimate.club/features/progress-tracking): Track all your fitness progress in AiMate Fitness so you can see how far you have come and stay consistent.
+- [Fitness Dashboard](https://www.aimate.club/features/fitness-dashboard): The AiMate Fitness dashboard brings your workouts, diet guidance and progress together in one clear view.
+
+## How AiMate Fitness works
+
+1. Tell AiMate Fitness your fitness goal, lifestyle and preferences.
+2. Your personal AI workout assistant builds a plan around you — workouts and, if you want, diet recommendations.
+3. Follow your plan day by day; AiMate Fitness adapts and motivates you as you progress.
+4. Track your progress on your AiMate Fitness dashboard and keep your momentum going.
+
+## Price
+
+AiMate Fitness is a free AI fitness app — free of cost. Join the early-access waitlist free from the AiMate Fitness website.
+
+## Official links
+
+- Website: https://www.aimate.club/
+- All features: https://www.aimate.club/features
+- Contact: https://www.aimate.club/contact
+- Email: admin@aimate.club
+- Instagram (AiMate Fitness): https://www.instagram.com/aimate.club/
+- Sitemap: https://www.aimate.club/sitemap.xml

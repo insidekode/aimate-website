@@ -106,7 +106,13 @@ const BannerImages = ({ homeData }: { homeData: homeType }) => {
                 <div className="relative w-full aspect-9/19 overflow-hidden">
                   <Image
                     src={urlFor(image.previewImage).url()}
-                    alt={image.previewAltText || `App Preview ${index + 1}`}
+                    alt={
+                      image.previewAltText &&
+                      image.previewAltText.trim().length > 30 &&
+                      !/^preview\s*\d*$/i.test(image.previewAltText.trim())
+                        ? image.previewAltText
+                        : `AiMate Fitness app screenshot ${index + 1} — free AI fitness app AiMate Fitness`
+                    }
                     height={800}
                     width={800}
                     className="object-cover"
