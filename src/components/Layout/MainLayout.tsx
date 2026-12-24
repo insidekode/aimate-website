@@ -18,7 +18,7 @@ const MainLayout = ({
     <LazyMotion features={domAnimation}>
       <BaseSeo />
       <Navbar menus={navData?.menus} />
-      {children}
+      <main>{children}</main>
       <Footer menus={footerData?.menus} />
     </LazyMotion>
   );

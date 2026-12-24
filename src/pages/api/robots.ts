@@ -1,20 +1,10 @@
 import { NextApiRequest, NextApiResponse } from "next";
-import { SITE_URL } from "@/constant";
+import { buildRobotsTxt } from "@/lib/robots";
 
+// Canonical robots.txt is served statically from public/robots.txt.
+// This handler returns the identical content for any direct /api/robots hit.
 export default function handler(req: NextApiRequest, res: NextApiResponse) {
-  let robots = `
-User-agent: *
-allow: /
-Disallow: /_next/static/
-Disallow: /_next/image/
-Disallow: /_next/server/
-Disallow: /_next/data/
-Disallow: /.next/
-Disallow: /api
-
-Sitemap: ${SITE_URL}/sitemap.xml
-    `.trim();
-
-  res.setHeader("Content-Type", "text/plain");
-  res.send(robots);
+  res.setHeader("Content-Type", "text/plain; charset=utf-8");
+  res.setHeader("Cache-Control", "public, max-age=86400");
+  res.send(buildRobotsTxt());
 }

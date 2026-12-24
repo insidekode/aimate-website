@@ -1,5 +1,6 @@
 import { menuType } from "@/lib/types";
 import MainLayout from "../Layout/MainLayout";
+import SeoData from "../Seo/SeoData";
 import { m } from "motion/react";
 import { Mail, Instagram } from "lucide-react";
 
@@ -12,6 +13,11 @@ const ContactContent = ({
 }) => {
   return (
     <MainLayout navData={navData} footerData={footerData}>
+      <SeoData
+        seoTitle="Contact AiMate Fitness — Free AI Fitness App"
+        seoDescription="Contact AiMate Fitness, the free AI fitness app. Email admin@aimate.club or follow AiMate Fitness on Instagram for AI fitness coach, workout plan and diet recommendation updates."
+        url="/contact"
+      />
       <div className="min-h-[70vh] flex flex-col items-center justify-center px-4 py-20 relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary/5 blur-[100px] rounded-full -z-10" />
 
@@ -68,7 +74,7 @@ const ContactContent = ({
                 Follow Us
               </h3>
               <p className="text-white/60 font-dm-sans text-lg group-hover:text-primary transition-colors">
-                @aimat.club
+                @aimate.club
               </p>
             </div>
           </m.a>

@@ -17,3 +17,10 @@ export const SitemapQuery = `*[_type == "pages"]{
   slug,
   _updatedAt
 }`;
+
+export const AppPreviewsQuery = `*[_type == "home"][0]{
+  appPreviews[]{
+    previewImage,
+    previewAltText
+  }
+}`;

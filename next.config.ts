@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactStrictMode: false,
+  poweredByHeader: false,
   images: {
     remotePatterns: [
       {
@@ -12,11 +13,32 @@ const nextConfig: NextConfig = {
     ],
     formats: ["image/avif", "image/webp"],
   },
-  async rewrites() {
+  // NOTE: /robots.txt and /llms.txt are served statically from public/ so
+  // every crawler (Googlebot, OAI-SearchBot, GPTBot, …) gets the same file.
+  async headers() {
     return [
       {
-        source: "/robots.txt",
-        destination: "/api/robots",
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          {
+            key: "Permissions-Policy",
+            value: "camera=(), microphone=(), geolocation=()",
+          },
+        ],
+      },
+      {
+        source: "/assets/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=86400, immutable" },
+        ],
+      },
+      {
+        source: "/icons/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=86400, immutable" },
+        ],
       },
     ];
   },

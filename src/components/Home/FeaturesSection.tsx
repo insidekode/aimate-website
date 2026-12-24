@@ -1,6 +1,8 @@
 import { m } from "motion/react";
 import Image from "next/image";
+import Link from "next/link";
 import { useState, useEffect } from "react";
+import { getFeatureForCardTitle } from "@/lib/features";
 import { homeType } from "@/lib/types";
 import { Badge } from "../ui/badge";
 import { urlFor } from "@/client/sanity-client";
@@ -87,6 +89,22 @@ const FeaturesSection = ({ homeData }: { homeData: homeType }) => {
             >
               {homeData.featuresItems?.[0]?.description}
             </m.p>
+            {(() => {
+              const f = getFeatureForCardTitle(
+                homeData.featuresItems?.[0]?.title
+              );
+              return f ? (
+                <p className="text-center mt-2">
+                  <Link
+                    href={`/features/${f.slug}`}
+                    className="text-sm text-primary underline underline-offset-4"
+                    aria-label={`Learn more about ${f.name} in AiMate Fitness`}
+                  >
+                    Learn more about {f.name} in AiMate Fitness →
+                  </Link>
+                </p>
+              ) : null;
+            })()}
 
             <m.div
               initial={{ opacity: 0, y: 20, scale: 0.9 }}
@@ -97,7 +115,7 @@ const FeaturesSection = ({ homeData }: { homeData: homeType }) => {
               {homeData.featuresItems?.[0]?.previewImage && (
                 <Image
                   src={urlFor(homeData.featuresItems[0].previewImage).url()}
-                  alt={homeData.featuresItems[0].title}
+                  alt={`AiMate Fitness app screenshot — ${homeData.featuresItems[0].title} in the free AI fitness app AiMate Fitness`}
                   width={400}
                   height={300}
                   className="mt-2 w-[285px] h-auto mx-auto"
@@ -154,7 +172,7 @@ const FeaturesSection = ({ homeData }: { homeData: homeType }) => {
                 >
                   <Image
                     src={urlFor(avatar).url()}
-                    alt={`User Avatar ${index + 1}`}
+                    alt={`AiMate Fitness user ${index + 1} — free AI fitness app community`}
                     width={40}
                     height={40}
                     className={cn(
@@ -253,6 +271,22 @@ const FeaturesSection = ({ homeData }: { homeData: homeType }) => {
             >
               {homeData.featuresItems?.[1]?.description}
             </m.p>
+            {(() => {
+              const f = getFeatureForCardTitle(
+                homeData.featuresItems?.[1]?.title
+              );
+              return f ? (
+                <p className="text-center mt-2">
+                  <Link
+                    href={`/features/${f.slug}`}
+                    className="text-sm text-primary underline underline-offset-4"
+                    aria-label={`Learn more about ${f.name} in AiMate Fitness`}
+                  >
+                    Learn more about {f.name} in AiMate Fitness →
+                  </Link>
+                </p>
+              ) : null;
+            })()}
 
             <m.div
               initial={{ opacity: 0, y: 20, scale: 0.9 }}
@@ -263,7 +297,7 @@ const FeaturesSection = ({ homeData }: { homeData: homeType }) => {
               {homeData.featuresItems?.[1]?.previewImage && (
                 <Image
                   src={urlFor(homeData.featuresItems[1].previewImage).url()}
-                  alt={homeData.featuresItems[1].title}
+                  alt={`AiMate Fitness app screenshot — ${homeData.featuresItems[1].title} in the free AI fitness app AiMate Fitness`}
                   width={400}
                   height={300}
                   className="mt-2 w-[285px] h-auto mx-auto"
@@ -302,6 +336,22 @@ const FeaturesSection = ({ homeData }: { homeData: homeType }) => {
             >
               {homeData.featuresItems?.[2]?.description}
             </m.p>
+            {(() => {
+              const f = getFeatureForCardTitle(
+                homeData.featuresItems?.[2]?.title
+              );
+              return f ? (
+                <p className="text-center mt-2">
+                  <Link
+                    href={`/features/${f.slug}`}
+                    className="text-sm text-primary underline underline-offset-4"
+                    aria-label={`Learn more about ${f.name} in AiMate Fitness`}
+                  >
+                    Learn more about {f.name} in AiMate Fitness →
+                  </Link>
+                </p>
+              ) : null;
+            })()}
 
             <m.div
               initial={{ opacity: 0, y: 20, scale: 0.9 }}
@@ -312,7 +362,7 @@ const FeaturesSection = ({ homeData }: { homeData: homeType }) => {
               {homeData.featuresItems?.[2]?.previewImage && (
                 <Image
                   src={urlFor(homeData.featuresItems[2].previewImage).url()}
-                  alt={homeData.featuresItems[2].title}
+                  alt={`AiMate Fitness app screenshot — ${homeData.featuresItems[2].title} in the free AI fitness app AiMate Fitness`}
                   width={400}
                   height={300}
                   className="mt-2 w-[285px] h-auto mx-auto"
